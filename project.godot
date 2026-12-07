@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="gamejaming"
+run/main_scene="uid://do8qmwn7rcjan"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Maingame="*uid://utys0pnxihuo"
 
 [display]
 

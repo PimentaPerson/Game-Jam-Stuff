@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dlv3rda3b0ucc"]
+
+[ext_resource type="Script" uid="uid://63s006ls20hd" path="res://prep_scene.gd" id="1_al28c"]
+[ext_resource type="PackedScene" uid="uid://onybs3qeeqdt" path="res://settings.tscn" id="2_jsmh0"]
+
+[node name="PrepScene" type="Node2D" unique_id=312285549]
+script = ExtResource("1_al28c")
+
+[node name="Label" type="Label" parent="." unique_id=1466509166]
+offset_left = 289.0
+offset_top = 270.0
+offset_right = 868.0
+offset_bottom = 319.0
+text = "Please replace this scene with scene 1 that Vinipsh is working on thank you
+(and the change_scene_to_file that got you here parameter too)"
+
+[node name="Settings" parent="." unique_id=1670474149 instance=ExtResource("2_jsmh0")]
+z_index = 99
