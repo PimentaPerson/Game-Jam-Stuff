@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bj26khnj8882c"]
+
+[ext_resource type="Texture2D" uid="uid://d08cvompl8id4" path="res://icon.svg" id="1_psafj"]
+[ext_resource type="Script" uid="uid://ded7glja3nehw" path="res://Scripts/slot_1.gd" id="2_5tt2m"]
+
+[node name="Control" type="Control" unique_id=821761040]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=586286275]
+layout_mode = 0
+offset_right = 284.0
+offset_bottom = 219.0
+scale = Vector2(0.68, 0.68)
+columns = 3
+
+[node name="Slot1" type="TextureRect" parent="GridContainer" unique_id=1264344642]
+layout_mode = 2
+texture = ExtResource("1_psafj")
+script = ExtResource("2_5tt2m")
+
+[node name="Slot2" type="TextureRect" parent="GridContainer" unique_id=132913952]
+layout_mode = 2
+texture = ExtResource("1_psafj")
+
+[node name="Slot3" type="TextureRect" parent="GridContainer" unique_id=70397474]
+layout_mode = 2
+texture = ExtResource("1_psafj")

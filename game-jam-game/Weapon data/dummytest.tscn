@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bdhs2j8udmj6i"]
+
+[ext_resource type="PackedScene" uid="uid://dkfv4cjgs2ksf" path="res://Scenes/character_body_2d.tscn" id="1_35gmv"]
+[ext_resource type="PackedScene" uid="uid://cs5tykx63lq8h" path="res://Scenes/player.tscn" id="2_1y0bp"]
+
+[node name="Dummytest" type="Node" unique_id=1237892919]
+
+[node name="Dummy" parent="." unique_id=956968431 instance=ExtResource("1_35gmv")]
+position = Vector2(579, 302)
+
+[node name="Player" parent="." unique_id=600426220 instance=ExtResource("2_1y0bp")]
+position = Vector2(77, 98)

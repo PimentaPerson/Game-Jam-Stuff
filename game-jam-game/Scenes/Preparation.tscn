@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://dafokqdx7kryv"]
+
+[ext_resource type="Script" uid="uid://qedxju1t4gkp" path="res://Scripts/can_open_trash.gd" id="1_6phck"]
+[ext_resource type="PackedScene" uid="uid://cs5tykx63lq8h" path="res://Scenes/player.tscn" id="1_jq1qu"]
+[ext_resource type="Script" uid="uid://crfrghio10jl1" path="res://Scripts/test_arena.gd" id="2_upnbs"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f0wps"]
+radius = 48.10079
+height = 96.20158
+
+[node name="Node" type="Node" unique_id=928939924]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1449098054]
+offset_right = 1155.0
+offset_bottom = 650.0
+color = Color(0.26438895, 0.26438907, 0.264389, 1)
+
+[node name="Cranker" type="Label" parent="." unique_id=547314951]
+offset_left = 754.99994
+offset_top = 16.0
+offset_right = 849.99994
+offset_bottom = 39.0
+scale = Vector2(2.7955687, 1.8628316)
+text = "The Cranker"
+
+[node name="Trash" type="Label" parent="." unique_id=1300209858]
+offset_left = 29.99997
+offset_top = 360.00003
+offset_right = 117.99997
+offset_bottom = 383.00003
+rotation = -1.5646971
+scale = Vector2(2.7599988, 2.1200006)
+text = "Trash Heap"
+script = ExtResource("1_6phck")
+
+[node name="Area2D" type="Area2D" parent="Trash" unique_id=1087766189]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Trash/Area2D" unique_id=1115447504]
+position = Vector2(40.656326, 16.186914)
+shape = SubResource("CapsuleShape2D_f0wps")
+
+[node name="Test Arena" type="Label" parent="." unique_id=166923803]
+offset_left = 1132.0001
+offset_top = 158.0
+offset_right = 1338.0001
+offset_bottom = 181.0
+rotation = 1.5628551
+scale = Vector2(2.1414988, 2.1848629)
+text = "Test Arena ( Dummy area )"
+script = ExtResource("2_upnbs")
+
+[node name="Area2D" type="Area2D" parent="Test Arena" unique_id=1700006128]
+position = Vector2(142.17438, 31.315521)
+rotation = -3.127831
+scale = Vector2(1.2888114, 0.97031695)
+skew = 0.00056290627
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Test Arena/Area2D" unique_id=646098262]
+position = Vector2(28.342117, 17.22811)
+scale = Vector2(1.8257182, 1)
+shape = SubResource("CapsuleShape2D_f0wps")
+
+[node name="Arena" type="Label" parent="." unique_id=1015113461]
+offset_left = 290.0
+offset_top = 4.0
+offset_right = 379.0
+offset_bottom = 27.0
+scale = Vector2(2.7880783, 2.7647057)
+text = "Main Arena"
+
+[node name="Area2D" parent="." unique_id=600426220 instance=ExtResource("1_jq1qu")]
+position = Vector2(599, 326)
+
+[connection signal="area_entered" from="Trash/Area2D" to="Trash" method="_on_area_2d_area_entered"]
+[connection signal="area_entered" from="Test Arena/Area2D" to="Test Arena" method="_on_area_2d_area_entered"]
